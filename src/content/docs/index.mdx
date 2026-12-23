@@ -1,0 +1,61 @@
+---
+title: JEE Chemistry Notes
+description: Complete original JEE Main 2027 Chemistry revision notes across all 25 chapters (1,721 items), formulas, traps, and 31 verified diagrams.
+template: splash
+hero:
+  tagline: All 25 chapters (1,500 Must-Do PYQs + 221 99%ile Boosters = 1,721 items) distilled into original notes, KaTeX + mhchem equations, traps, and 31 verified RDKit/Matplotlib diagrams.
+  actions:
+    - text: Start Chapter 01
+      link: chapters/01-some-basic-concepts/
+      icon: right-arrow
+      variant: primary
+    - text: Full Formula Sheet
+      link: reference/formula-sheet/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+## What Is Published Here
+
+<CardGrid stagger>
+  <Card title="All 25 Chapters Complete" icon="approve-check-circle">
+    **1,721 / 1,721 items covered** across Physical Chemistry (Ch 01–11), Inorganic Chemistry (Ch 12–15), and Organic Chemistry & Biomolecules (Ch 16–25).
+  </Card>
+  <Card title="31 Verified Original Diagrams" icon="seti:image">
+    Custom Bohr spectra, Period 2 IE anomalies, MOT bond-order triangle, P–V curves, Raoult deviations, kinetics plots, CFT splitting, RDKit molecules (incl. Thyroxine & biomolecules), and chapter maps.
+  </Card>
+  <Card title="KaTeX + mhchem Equations" icon="seti:tex">
+    Mathematical equations and balanced chemical formulae (such as $\ce{H2SO4}$, $\ce{K2Cr2O7}$, $\ce{C15H11I4NO4}$) render natively via build-time KaTeX with `mhchem` bundled into the site.
+  </Card>
+  <Card title="Original Notes Only" icon="document">
+    Zero copyrighted question text or MCQ options are published in `src/`. Source PDFs and full key/hint registers live locally inside the gitignored `private/` folder.
+  </Card>
+</CardGrid>
+
+## Quick Navigation
+
+<CardGrid>
+  <LinkCard
+    title="Physical Chemistry (Ch 01–11)"
+    description="Mole concept, Atomic Structure, Periodicity, Bonding, Thermo, Equilibrium, Redox, Solutions, Electrochem, Kinetics."
+    href={base + 'chapters/01-some-basic-concepts/'}
+  />
+  <LinkCard
+    title="Inorganic Chemistry (Ch 12–15)"
+    description="p-Block (13–18), d- & f-Block (K2Cr2O7, KMnO4), and Coordination Compounds (123 items — #1 highest volume!)."
+    href={base + 'chapters/15-coordination-compounds/'}
+  />
+  <LinkCard
+    title="Organic & Biomolecules (Ch 16–25)"
+    description="GOC (116 items), Isomerism, POC, Hydrocarbons, Halides, Alcohols, Carbonyls, Acids, Amines, Biomolecules."
+    href={base + 'chapters/16-goc/'}
+  />
+  <LinkCard
+    title="Progress & Blueprint (25 / 25)"
+    description="Complete chapter-wise breakdown of all 1,721 items, ranked highest-first."
+    href={base + 'reference/progress/'}
+  />
+</CardGrid>

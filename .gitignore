@@ -1,0 +1,15 @@
+# Private / copyrighted source files (MUST stay ignored before first commit)
+private/
+*.pdf
+
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
