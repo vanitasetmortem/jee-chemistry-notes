@@ -41,3 +41,6 @@ sidebar:
 **High-Yield Traps:** Giving $\mathrm{pH} = 8$ for $10^{-8}\ M\ \ce{HCl}$ (it is $\approx 6.98$!) · Forgetting to include $x^x y^y$ stoichiometric factors in $K_{sp}$ · Using `WA+WB` formula with a $\log C$ term (it is $C$-independent!) · Comparing $K_{sp}$ values directly for salts of *different stoichiometries* (always compare molar solubility $s$!).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1)
+- **Cross-stoichiometry solubility ratio:** If $K_{sp}(\ce{Ag2CrO4}) = 4s_1^3 = 32x$ and $K_{sp}(\ce{AgBr}) = s_2^2 = 4y$, solve each molar solubility *separately* ($s_1 = 2x^{1/3}$, $s_2 = 2y^{1/2}$) before taking $s_1 / s_2$.

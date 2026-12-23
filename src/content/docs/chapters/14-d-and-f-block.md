@@ -40,3 +40,7 @@ sidebar:
 **High-Yield Traps:** Explaining $\ce{KMnO4}$ or $\ce{K2Cr2O7}$ colour via $d\text{–}d$ transition (they are $d^0$ — it is **LMCT**!) · Writing $\ce{I^- -> I2}$ for $\ce{KMnO4}$ in neutral medium (it forms **$\ce{IO3^-}$**!) · Using $\mathrm{Mn^{3+}}$ as stable (disproportionates in aqueous solution).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Jan S1)
+- **Manganate disproportionation in acidic medium:**
+  $$\ce{3MnO4^{2-} (green) + 4H+ -> 2MnO4^- (purple) + MnO2 (black/brown ppt) + 2H2O}$$

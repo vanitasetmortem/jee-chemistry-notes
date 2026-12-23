@@ -39,3 +39,7 @@ sidebar:
 **High-Yield Traps:** Forgetting $i$ on strong electrolytes like $\ce{NaCl}$, $\ce{CaCl2}$, or $\ce{K4[Fe(CN)6]}$ · Mixing up **liquid mole fraction** ($x_A$) with **vapour mole fraction** ($y_A$) · Reversing association ($i < 1$) and dissociation ($i > 1$) formulas · Confusing positive deviation (min-boiling azeotrope) with negative deviation (max-boiling azeotrope).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1 & Jan S1)
+- **Linking $\Delta T_f$ to weak-acid $K_a$:** For a monoprotic weak acid ($i = 1 + \alpha$), determine $i$ from $\Delta T_f = i K_f m$, find $\alpha = i - 1$, then compute $K_a = \dfrac{C\alpha^2}{1 - \alpha}$.
+- **Linking $\Delta T_b$ to compound molar mass:** For two non-ionisable compounds $\ce{PQ}$ and $\ce{PQ2}$ in the same solvent, compute each molar mass from $M = 1000 K_b w_2 / (\Delta T_b w_1)$ and solve the $2 \times 2$ linear system for $P$ and $Q$.

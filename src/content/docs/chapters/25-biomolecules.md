@@ -50,3 +50,7 @@ sidebar:
 **High-Yield Traps:** Calling **sucrose** a reducing sugar (it is **non-reducing**!) · Saying denaturation breaks peptide bonds (**$1^\circ$ sequence remains intact!**) · Confusing **C2 epimer (mannose)** vs **C4 epimer (galactose)** · Forgetting **Vitamin B12** contains **cobalt (Co)**.
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1 & Jan S1)
+- **Vitamin B-complex chemical names:** $\mathrm{B_1}$ = **Thiamine**, $\mathrm{B_2}$ = **Riboflavin**, $\mathrm{B_6}$ = **Pyridoxine**, $\mathrm{C}$ = **Ascorbic acid**.
+- **Amino-acid structure traps:** **Proline** has a **5-membered** pyrrolidine ring (not 6-membered); **Histidine** contains a heterocyclic **imidazole** ring; **Cysteine** carries **$-\mathrm{CH_2SH}$** (thiol), while **Methionine** carries **$-\mathrm{CH_2CH_2SCH_3}$** (thioether).

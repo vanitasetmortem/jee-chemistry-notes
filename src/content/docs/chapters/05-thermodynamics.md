@@ -48,3 +48,6 @@ sidebar:
 **High-Yield Traps:** Mixing $\mathrm{kJ}$ ($\Delta H$) and $\mathrm{J\ K^{-1}}$ ($\Delta S$) in $\Delta G = \Delta H - T\Delta S$ · Reversing bond-enthalpy subtraction (it is **reactants − products**, opposite of $\Delta_f H^\circ$!) · Including solids/liquids in $\Delta n_g$ · Wrong sign for work done *by* the system (negative in chemistry IUPAC convention).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1)
+- **Thermochemical heat-term sign trap:** When a balanced equation writes **`+ Q kJ/mol` on the product side** (e.g., $\ce{2Al + 6HCl -> Al2Cl6 + 3H2 + 1200\ kJ}$), the reaction is **exothermic**, so $\Delta H = -Q$. Never flip it to positive during Hess's law summation!

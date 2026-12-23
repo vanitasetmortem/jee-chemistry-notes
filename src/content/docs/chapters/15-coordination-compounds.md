@@ -43,3 +43,7 @@ sidebar:
 **High-Yield Traps:** Saying tetrahedral complexes show cis–trans isomerism (they **never** do!) · Putting $\ce{trans-[Co(en)2Cl2]+}$ as optically active (**only cis is active**) · Confusing $\ce{[Ni(CO)4]}$ ($sp^3$, tetrahedral, **diamagnetic**) with $\ce{[NiCl4]^{2-}}$ ($sp^3$, tetrahedral, **paramagnetic**).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1)
+- **Spectrochemical ordering of $\Delta_o$ for $\mathrm{Cr(III)}$ complexes (low $\to$ high wavenumber):**
+  $$\ce{[CrF6]^{3-} < [Cr(H2O)6]^{3+} < [Cr(en)3]^{3+} < [Cr(CN)6]^{3-}}$$

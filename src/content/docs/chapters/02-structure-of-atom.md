@@ -49,3 +49,6 @@ sidebar:
 **High-Yield Traps:** Applying Bohr model to multi-electron atoms (valid only for 1-$e^-$ species $\ce{H, He+, Li^{2+}}$) · Confusing *angular nodes* ($l$) with *radial nodes* ($n-l-1$) · Forgetting $4\pi$ (not $2\pi$) in Heisenberg's formula · Confusing **energy of photon** ($\propto 1/\lambda$) with **intensity** (photon count).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Jan S1)
+- **Identical spectral-line frequency shortcut:** For $\ce{He+}$ ($Z=2$), the **2nd line of the Balmer series** ($n=4 \to 2$) has $Z^2\left(\frac{1}{2^2} - \frac{1}{4^2}\right) = 4\left(\frac{3}{16}\right) = \frac{3}{4}$, which equals the **1st line of the Lyman series** of $\ce{H}$ ($Z=1$, $n=2 \to 1$: $1 - \frac{1}{4} = \frac{3}{4}$).

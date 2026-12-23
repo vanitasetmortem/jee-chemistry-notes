@@ -40,3 +40,8 @@ sidebar:
 **High-Yield Traps:** Using $2P_0 - P_t$ blindly when $\Delta n_g \ne 1$ (always derive from the ICE table!) · Forgetting $2.303$ when switching between $\ln$ and $\log_{10}$ · Mixing $\mathrm{kJ}$ ($E_a$) and $\mathrm{J\ K^{-1}\ mol^{-1}}$ ($R = 8.314$) · Claiming a catalyst shifts equilibrium constant $K$.
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1)
+- **Completion time ($t_{100\%}$) vs half-life ($t_{1/2}$):**
+  - **Zero-order:** $t_{100\%} = 2\,t_{1/2}$ (reaches zero in finite time).
+  - **First-order:** $t_{100\%} = \infty$ (exponential decay approaches zero asymptotically).

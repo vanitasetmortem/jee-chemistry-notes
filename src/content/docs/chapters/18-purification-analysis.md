@@ -41,3 +41,7 @@ sidebar:
 **High-Yield Traps:** Applying Kjeldahl to nitrobenzene, azobenzene, or pyridine (use **Dumas** instead!) · Forgetting factor `2` ($n_f$) when Kjeldahl acid is $\ce{H2SO4}$ · Confusing Prussian blue (**N**) with blood red (**N + S**).
 
 </div>
+
+## Additional Drive Shift Insights (2026 Apr S1)
+- **Azeotropes & distillation:** An **azeotropic mixture boils at constant temperature with identical liquid/vapour composition**, so it **cannot be separated by fractional distillation**.
+- **Qualitative salt-analysis markers:** **Apple-green flame** $\implies \ce{Ba^{2+}}$ (confirmed by yellow $\ce{BaCrO4}$ ppt in acetic acid); **canary-yellow ppt** with conc. $\ce{HNO3}$ + ammonium molybdate $\implies \ce{PO4^{3-}}$ (phosphate).
